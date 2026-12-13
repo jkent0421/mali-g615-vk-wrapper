@@ -1,0 +1,27 @@
+# Mali-G615 Vulkan Wrapper config
+# Copy to /sdcard/mali_g615.conf on Poco X6 Pro 5G (or set MALI_G615_CONFIG)
+
+enable_logging=true
+log_shader_stats=true
+log_slow_pipelines=true
+slow_pipeline_threshold_ms=16
+
+# SPIR-V optimization passes
+enable_spirv_opt=true
+strip_debug_info=true
+strip_nops=true
+# Aggressive: adds RelaxedPrecision to eligible FP32 ALU ops in fragment shaders (Valhall 2x FP16 path).
+# Enable per-game if visual quality remains intact.
+relax_fragment_precision=false
+dump_spirv_stats_only=false
+
+# TBDR render pass checks
+log_tbdr_warnings=true
+# Experimental: changes unused depth/stencil STORE_OP_STORE to DONT_CARE on single-subpass passes.
+optimize_transient_store_op=false
+
+# Diagnostics / Testing
+force_disable_robust_buffer_access=false
+
+# Optional override if your ROM uses a different vendor Vulkan ICD filename
+# system_vulkan_path=/vendor/lib64/hw/vulkan.mt6897.so

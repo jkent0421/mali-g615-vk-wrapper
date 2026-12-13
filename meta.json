@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "name": "Mali-G615 Vulkan Wrapper (Poco X6 Pro)",
+  "description": "Custom Vulkan wrapper & SPIR-V optimizer targeting Arm Mali-G615 MC6 (Valhall CSF / Dimensity 8300-Ultra)",
+  "author": "Custom",
+  "packageVersion": "0.1.0",
+  "vendor": "ARM / Custom Wrapper",
+  "driverVersion": "0.1.0-g615",
+  "minApi": 29,
+  "libraryName": "libvulkan_mali_g615.so"
+}

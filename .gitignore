@@ -1,0 +1,16 @@
+# Build outputs
+build-*/
+*.o
+*.so
+*.a
+*.zip
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
